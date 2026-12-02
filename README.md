@@ -1,22 +1,41 @@
-# Rahul Maravi — Portfolio
 
-A responsive, interactive 3D-inspired personal portfolio website.
+# Rahul Maravi — Software Engineer Portfolio
 
-## Run locally
-Open `index.html` in a browser. Or run:
-```bash
-python3 -m http.server 8000
-```
-Then visit http://localhost:8000
+🌐 **Live Portfolio:** https://maravi197.github.io/My_Portfolio/
 
-## Personal details configured
-- Email: rahulmaravi2005@gmail.com
-- GitHub: https://github.com/maravi197
-- LinkedIn: https://www.linkedin.com/in/rahul-maravi-0a567b317/
-- Featured project: Personal Portfolio Website
-- Resume: intentionally omitted
+Welcome to my personal portfolio! I'm Rahul Maravi, a B.Tech student in Mathematics & Computing at **IIT (ISM) Dhanbad**, interested in software engineering, problem-solving, and building useful products.
 
-## Before publishing
-- If you create a dedicated repository for this portfolio, replace the GitHub profile link on the project card with that repository URL.
-- Add more real projects as you complete them.
-- Deploy using GitHub Pages or Vercel.
+## About Me
+
+- 🎓 B.Tech — Mathematics & Computing, IIT (ISM) Dhanbad
+- 💻 Focus: Software Engineering / SDE
+- 🧠 Interests: Data Structures & Algorithms, Competitive Programming, and Web Development
+- 🚀 Always learning, building, and improving.
+
+## Featured Project
+
+### Personal Portfolio Website
+
+A responsive personal website to introduce my background, highlight my skills and projects, and make it easy to connect with me.
+
+**Built with:** HTML, CSS, JavaScript
+
+🔗 **Live Demo:** https://maravi197.github.io/My_Portfolio/
+
+## Tech & Skills
+
+- **Programming:** C++, Python, JavaScript
+- **Computer Science:** Data Structures, Algorithms, OOP
+- **Web:** HTML, CSS, JavaScript, Laravel
+- **Database:** SQL, MariaDB
+- **Tools:** Git, GitHub, Linux
+
+## Connect With Me
+
+- **Email:** [rahulmaravi2005@gmail.com](mailto:rahulmaravi2005@gmail.com)
+- **GitHub:** [github.com/maravi197](https://github.com/maravi197)
+- **LinkedIn:** [Rahul Maravi](https://www.linkedin.com/in/rahul-maravi-0a567b317/)
+
+---
+
+⭐ Thanks for visiting my portfolio!
