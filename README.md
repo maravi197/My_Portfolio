@@ -1,4 +1,3 @@
-
 # Rahul Maravi — Software Engineer Portfolio
 
 🌐 **Live Portfolio:** https://maravi197.github.io/My_Portfolio/
